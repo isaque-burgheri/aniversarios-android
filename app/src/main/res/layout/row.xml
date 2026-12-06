@@ -1,5 +1,8 @@
-<LinearLayout android:id="@+id/person" xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="14dp">
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="8dp">
+<LinearLayout android:id="@+id/person" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="8dp">
 <TextView android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="18sp" android:maxLines="1" android:ellipsize="end"/>
 <TextView android:id="@+id/age" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="14sp"/>
 <TextView android:id="@+id/date" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#BBFFFFFF" android:textSize="11sp"/>
+<TextView android:id="@+id/countdown" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="#BBFFFFFF" android:textSize="12sp" android:textStyle="bold"/>
+</LinearLayout>
 </LinearLayout>

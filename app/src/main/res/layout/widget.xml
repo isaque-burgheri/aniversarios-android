@@ -2,6 +2,7 @@
  android:layout_width="match_parent" android:layout_height="match_parent"
  android:orientation="vertical" android:padding="18dp" android:background="@drawable/glass">
  <TextView android:id="@+id/header" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Aniversários" android:textColor="#FFFFFFFF" android:textSize="16sp"/>
+ <TextView android:id="@+id/next" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="#FFFFFFFF" android:textSize="12sp" android:maxLines="1" android:ellipsize="end" android:visibility="gone"/>
  <TextView android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="10dp" android:layout_marginBottom="12dp" android:background="#66FFFFFF"/>
  <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
   <ListView android:id="@+id/rows" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@android:color/transparent" android:dividerHeight="0dp" android:scrollbars="vertical" android:scrollbarStyle="insideOverlay" android:clipToPadding="false"/>

@@ -6,6 +6,11 @@ Widget de aniversários com cadastro local e idade em anos, meses e dias.
 
 <img src="docs/images/widget-exemplo.jpg" alt="Widget Aniversários na tela inicial do Android, com painel translúcido e idades em anos, meses e dias" width="320" />
 
+## Versão 1.3
+Cada pessoa mostra quantos dias faltam para o próximo aniversário ("Faltam N dias", "Amanhã" ou "🎂 Hoje é o aniversário!").
+O próximo aniversário (ou os empatados) fica com o cartão destacado e, no dia, o destaque é dourado.
+Uma linha sob o título resume quem é o próximo, mesmo que ele esteja fora da área visível da lista. Quem nasceu em 29/02 comemora em 28/02 nos anos não bissextos.
+
 ## Versão 1.2
 O botão central do rodapé alterna entre **Idade** (mais velhos primeiro) e **Data** (mês e dia, de janeiro a dezembro, ignorando o ano de nascimento).
 O texto indica a ordem atual. A escolha fica salva e vale para todos os widgets, inclusive após atualizar ou reiniciar o aparelho. O padrão é mais velhos primeiro.

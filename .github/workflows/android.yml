@@ -32,6 +32,11 @@ jobs:
           mkdir -p /tmp/order-tests
           javac -d /tmp/order-tests app/src/main/java/br/com/aniversarios/BirthdayOrder.java BirthdayOrderCheck.java
           java -cp /tmp/order-tests br.com.aniversarios.BirthdayOrderCheck
+      - name: Validar contagem de dias
+        run: |
+          mkdir -p /tmp/next-tests
+          javac -d /tmp/next-tests app/src/main/java/br/com/aniversarios/NextBirthday.java NextBirthdayCheck.java
+          java -cp /tmp/next-tests br.com.aniversarios.NextBirthdayCheck
       - name: Compilar APK
         run: bash gradlew assembleDebug --stacktrace
       - uses: actions/upload-artifact@v4
