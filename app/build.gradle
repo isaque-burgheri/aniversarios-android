@@ -2,6 +2,14 @@ plugins { id 'com.android.application' }
 android {
  namespace 'br.com.aniversarios'
  compileSdk 35
- defaultConfig { applicationId 'com.isaque.burgheri'; minSdk 26; targetSdk 35; versionCode 3; versionName '1.2' }
+ defaultConfig { applicationId 'com.isaque.burgheri'; minSdk 26; targetSdk 35; versionCode 4; versionName '1.3'; testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner' }
+ signingConfigs {
+  // Chave fixa: todo APK gerado (em qualquer máquina) assina igual e atualiza por cima do instalado.
+  debug { storeFile file('debug.keystore'); storePassword 'aniversarios'; keyAlias 'aniversarios'; keyPassword 'aniversarios' }
+ }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+ androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+ androidTestImplementation 'androidx.test:runner:1.6.2'
 }
