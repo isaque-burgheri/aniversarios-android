@@ -92,6 +92,10 @@ public class BirthdayWidget extends AppWidgetProvider {
   return r;
  }
  static void render(Context c, AppWidgetManager m, int id) {
+  m.updateAppWidget(id, build(c, id));
+  if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) m.notifyAppWidgetViewDataChanged(id, R.id.rows);
+ }
+ static RemoteViews build(Context c, int id) {
   RemoteViews v = new RemoteViews(c.getPackageName(), R.layout.widget);
   LocalDate today = LocalDate.now();
   v.setTextViewText(R.id.header, "Aniversários · " + today.format(DateTimeFormatter.ofPattern("dd/MM")));
@@ -138,7 +142,6 @@ public class BirthdayWidget extends AppWidgetProvider {
   Intent order = new Intent(c, BirthdayWidget.class).setAction(TOGGLE_ORDER);
   v.setOnClickPendingIntent(R.id.order, PendingIntent.getBroadcast(c, 2, order,
       PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT));
-  m.updateAppWidget(id, v);
-  if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) m.notifyAppWidgetViewDataChanged(id, R.id.rows);
+  return v;
  }
 }
