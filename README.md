@@ -26,6 +26,6 @@ Abra **Actions → Gerar APK → execução concluída → Artifacts → Anivers
 
 Para gerar novamente, use **Run workflow**. Novos commits em main também iniciam a compilação.
 
-O APK é uma versão de teste assinada automaticamente. Builds em máquinas distintas podem usar chaves diferentes. Se o Android recusar a atualização, não desinstale sem preservar os cadastros: desinstalar apaga os dados.
+A partir da versão 1.3 o APK é assinado com uma chave fixa (`app/debug.keystore`), então os próximos APKs instalam por cima do anterior sem perder os cadastros. APKs anteriores à 1.3 usavam chaves diferentes por build: para sair deles é preciso desinstalar uma vez (apaga os dados).
 
 O painel é translúcido, sem desfoque real do papel de parede. O widget solicita atualização a cada 30 minutos, sujeita à economia de bateria do Android.
